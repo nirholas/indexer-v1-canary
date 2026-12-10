@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "indexer-v1-canary"
-abstract: "Test whether an indexer preserves Message.config instead of silently downgrading v1."
+abstract: "Static browser tool that wraps key=value lines about a planned Solana v1 transaction (payload bytes, accounts, compute units) in a SHA-256 hashed JSON record with a byte meter against the 4,096-byte limit. It does not query or test any indexer. Runs locally."
 repository-code: "https://github.com/nirholas/indexer-v1-canary"
-url: "https://three.ws"
+url: "https://nirholas.github.io/indexer-v1-canary/"
 authors:
   - name: three.ws
     website: "https://three.ws"

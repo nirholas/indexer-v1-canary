@@ -2,7 +2,7 @@
   "slug": "indexer-v1-canary",
   "name": "Indexer V1 Canary",
   "kind": "tooling",
-  "description": "Test whether an indexer preserves Message.config instead of silently downgrading v1.",
+  "description": "Static browser tool that wraps key=value lines about a planned Solana v1 transaction (payload bytes, accounts, compute units) in a SHA-256 hashed JSON record with a byte meter against the 4,096-byte limit. It does not query or test any indexer. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

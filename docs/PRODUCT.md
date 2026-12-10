@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Test whether an indexer preserves Message.config instead of silently downgrading v1.
+Record planned Solana v1 resource figures as `key=value` lines in a hashed JSON record and show how it sizes against the 4,096-byte transaction v1 limit. It does not query or test an indexer.
 
 ## User flow
 
